@@ -1,5 +1,7 @@
 # SkillForge AI — Unified AI Career Intelligence & Skill Development Platform
 
+**Live Demo:** [https://skill-forge.amplify.app/](https://skill-forge.amplify.app/)
+
 SkillForge AI is a full-stack AI career intelligence platform built for university students, final-year job seekers, and early-career software developers. Instead of scattered tools for resumes, roadmaps, mock interviews, and study tracking, SkillForge AI connects everything into one continuous feedback loop:
 
 ```text
@@ -118,10 +120,6 @@ Project Repo: [Arpitsoniofficial0214/AI-SKILL-FORGE](https://github.com/Arpitson
 
 ---
 
-## 🌐 Localhost URLs (Run Locally & Open Directly)
+## 🌐 Live Demo
 
-After starting the backend (`.\build.ps1 spring-boot:run` in `backend/`) and frontend (`npm run dev` in `frontend/`) — or running `docker compose up --build -d` — open these links directly in your browser:
-
-- **SkillForge AI App (React Frontend):** http://localhost:5173
-- **Backend API Server:** http://localhost:8081
-- **Backend Health Check:** http://localhost:8081/api/health
+- **SkillForge AI (Live App):** [https://skill-forge.amplify.app/](https://skill-forge.amplify.app/)
