@@ -93,10 +93,10 @@ It answers the core question every student faces:
 
 ### Option C: Live Cloud Hosting (Free Tier — Render Backend + Vercel / GitHub Pages Frontend)
 1. **Backend + PostgreSQL (`Render.com`)**:
-   - Sign in at [render.com](https://render.com) with GitHub -> **New +** -> **Blueprint** -> select `bravoayushkumar-creator/Skill-forge-AI` (uses [`render.yaml`](render.yaml) automatically).
+   - Sign in at [render.com](https://render.com) with GitHub -> **New +** -> **Blueprint** -> select `Arpitsoniofficial0214/AI-SKILL-FORGE` (uses [`render.yaml`](render.yaml) automatically).
    - Once deployed, copy your live backend URL (e.g. `https://skillforge-backend.onrender.com`).
 2. **Frontend (`Vercel` — Recommended)**:
-   - Import `bravoayushkumar-creator/Skill-forge-AI` on Vercel with Root Directory = `frontend`, Framework = `Vite`, and Environment Variable `VITE_API_URL=https://skillforge-backend.onrender.com` ([`frontend/vercel.json`](frontend/vercel.json) handles React Router rewrites).
+   - Import `Arpitsoniofficial0214/AI-SKILL-FORGE` on Vercel with Root Directory = `frontend`, Framework = `Vite`, and Environment Variable `VITE_API_URL=https://skillforge-backend.onrender.com` ([`frontend/vercel.json`](frontend/vercel.json) handles React Router rewrites).
    - Update `FRONTEND_URL` on Render to include your Vercel domain for CORS.
 3. *(Optional)* **Frontend on GitHub Pages**: Enable **Settings -> Pages -> Source: GitHub Actions**, add repo variable `VITE_API_URL` pointing to your Render backend URL, and run the **Deploy Frontend to GitHub Pages** workflow.
 
@@ -107,3 +107,21 @@ It answers the core question every student faces:
 - **Backend Automated Tests:** `51/51` unit tests passing (`.\build.ps1 test`)
 - **Backend Executable Package:** `.\build.ps1 package -DskipTests` (`BUILD SUCCESS`)
 - **Frontend Production Build:** `npm run build` (`0` errors)
+
+---
+
+## 👨‍💻 Author
+
+**Arpit Soni**  
+GitHub: [@Arpitsoniofficial0214](https://github.com/Arpitsoniofficial0214)  
+Project Repo: [Arpitsoniofficial0214/AI-SKILL-FORGE](https://github.com/Arpitsoniofficial0214/AI-SKILL-FORGE)
+
+---
+
+## 🌐 Localhost URLs (Run Locally & Open Directly)
+
+After starting the backend (`.\build.ps1 spring-boot:run` in `backend/`) and frontend (`npm run dev` in `frontend/`) — or running `docker compose up --build -d` — open these links directly in your browser:
+
+- **SkillForge AI App (React Frontend):** http://localhost:5173
+- **Backend API Server:** http://localhost:8081
+- **Backend Health Check:** http://localhost:8081/api/health
