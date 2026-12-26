@@ -2,11 +2,14 @@ name: Deploy Frontend to GitHub Pages
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ main ]
-    paths:
-      - 'frontend/**'
-      - '.github/workflows/pages.yml'
+  # Auto-deploy disabled because GitHub Pages is not enabled on this repo.
+  # To deploy automatically, enable Settings -> Pages -> Source: GitHub Actions,
+  # then uncomment the push trigger below.
+  # push:
+  #   branches: [ main ]
+  #   paths:
+  #     - 'frontend/**'
+  #     - '.github/workflows/pages.yml'
 
 permissions:
   contents: read
